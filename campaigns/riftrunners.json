@@ -1,0 +1,65 @@
+{
+  "name": "Fate of the Riftrunners",
+  "vault": "/home/egoodwin/Documents/obsidian/riftrunners",
+  "style": "tagline",
+  "tag_line": "#faterpg #ttrpg #rifts",
+  "house_rules": "Fate Condensed House Rules.md",
+  "campaign_bible": "Fate of the Riftrunners.md",
+  "adventure_hooks": "Adventure Hooks.md",
+  "paths": {
+    "characters": "characters",
+    "npcs": "npcs",
+    "factions": "factions",
+    "monsters": "monsters",
+    "sessions": "sessions",
+    "solo_sessions": "sessions",
+    "campaign_state": "sessions/Campaign State.md",
+    "templates": "templates",
+    "journal": null
+  },
+  "templates": {
+    "session": "templates/Session Template.md",
+    "character": "templates/Character Template.md",
+    "npc": "templates/NPC Template.md",
+    "faction": "templates/Faction Template.md"
+  },
+  "session_name": "Session {nn} - {title}.md",
+  "solo_session_name": "Session {nn} - {title}.md",
+  "tone": "Firefly, Rifts, Robotech, Mad Max, Pacific Rim",
+  "setting_mechanics": [
+    "Reality Stress track: declare it in any scene near a Rift, active Ley Line, or volatile tech. Tick 1 box per failed or tied high-difficulty (+3 or more) magic or high-tech roll. When full, clear it and roll a Reality Stress consequence.",
+    "Mech Extras: a Fractal mech has its own skills and Mech Stress track. Damage hits the Mech first, then overflows to the pilot.",
+    "Magic: Lore covers Overcome and Create an Advantage. Magical Attacks and Defends need a Stunt. Check Valerius's Stabilizer Field (-1) and Null Legion Null Fields.",
+    "Cybernetic Scale and Scale steps: each Scale step adds +1 to a roll's modifier."
+  ],
+  "tracked_factions": [
+    "Technocracy of Solace",
+    "Arcane Union",
+    "Rift Raiders",
+    "The Mind-Riders",
+    "The Technogaia Hierarchy",
+    "AEGIS-7 & The Null Legion",
+    "Omnicron & The Ishtari (Praydiax, Rigel, Farazeis)",
+    "The Triumvirate & Xirixoth / Xykelex"
+  ],
+  "standing_levels": ["Allied", "Neutral", "Wary", "Hostile", "Hunted"],
+  "hidden_aspects": [],
+  "pc_voices": {},
+  "event_tables": {
+    "wild-zone": [
+      "1 - Reality Flicker: The current zone briefly overlaps with a prehistoric jungle, a cyber-metropolis, or a zero-G moon.",
+      "2 - Ley Line Surge: All Lore magic rolls gain +2, but ties or failures immediately tick Reality Stress.",
+      "3 - Omnicron Scout Pod: A mining harvester drone drops from orbit to strip the nearest metal-rich vehicle or mech.",
+      "4 - Technocracy Sweeper: High-altitude stealth sensors ping all active cybernetics and powered comms (Hacking or Stealth to mask).",
+      "5 - Mind-Rider Outriders: Two scouts on neuro-cycles shadow the party from a ridge, probing their surface thoughts.",
+      "6 - Xykelex Sinkhole: Chitinous alien tunnelers burst up beneath the heaviest target in the zone."
+    ],
+    "reality-stress": [
+      "1 - Gravity Inversion: Everyone in the zone floats unless anchored (Athletics or Physique to maneuver).",
+      "2 - Ghost Echoes: Holographic or astral echoes of past battles manifest as hostile hazards (Will or Lore to disperse).",
+      "3 - Tech/Magic Crosswire: Cybernetics spark wildly while spells gain erratic metallic shapes for the rest of the scene.",
+      "4 - Spontaneous Micro-Rift: A minor DeeBee, daemon, or displaced dinosaur tumbles into the middle of the conflict."
+    ]
+  },
+  "index_notes": []
+}

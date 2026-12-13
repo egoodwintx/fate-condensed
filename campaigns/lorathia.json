@@ -1,0 +1,48 @@
+{
+  "name": "Fate of Lorathia",
+  "vault": "/home/egoodwin/Documents/obsidian/lorathia",
+  "style": "frontmatter",
+  "frontmatter_keys": ["tags", "type", "created"],
+  "house_rules": "Campaign/Fate of Lorathia House Rules.md",
+  "campaign_bible": "Campaign/Fate of Lorathia.md",
+  "adventure_hooks": null,
+  "paths": {
+    "characters": "Campaign",
+    "npcs": "NPCs",
+    "factions": "World/Factions",
+    "monsters": "Bestiary",
+    "sessions": "Sessions",
+    "solo_sessions": "SoloSessions",
+    "campaign_state": "Campaign/Fate of Lorathia.md",
+    "templates": "Templates",
+    "journal": "Journal"
+  },
+  "templates": {
+    "session": "Templates/Session Template.md",
+    "character": "Templates/PC Template.md",
+    "npc": "Templates/NPC Template.md",
+    "monster": "Templates/Monster Template.md"
+  },
+  "session_name": "Fate of Lorathia - {date}.md",
+  "solo_session_name": "Solo - {date}.md",
+  "tone": "storms, Erlithem, the Golden Empire, Lorathian names and gods",
+  "setting_mechanics": [
+    "Magic: Arcane vs Clerical, attunement, and rituals (Direct or Ritualistic). A magic skill is required to cast, and the magic Aspect must reflect its history.",
+    "Oaths: a Free Aspect may bind a PC to a faction (link it as [[Faction]])."
+  ],
+  "tracked_factions": [],
+  "standing_levels": [],
+  "hidden_aspects": ["Lantern-Light Sees Through Lies"],
+  "pc_voices": {
+    "Xyphas Typhon": "Careful, watchful Initiate of the Lanterns of Gondol. Plain, exact sentences with nautical images. Doubts himself in small ways and keeps his oath close. Reads people from physical tells, in the manner of a young Sherlock Holmes: brash and eager, with the occasional self-correction. Oath: 'For the glory of Gondolel!'"
+  },
+  "event_tables": {},
+  "event_tables_note": "The solo oracle's random event action list lives in the campaign notes. Add it here as a table once it is located.",
+  "index_notes": [
+    "Campaign/Campaign Index.md",
+    "NPCs/NPCs Index.md",
+    "World/Factions/Factions Index.md",
+    "World/Items & Ships/Items & Ships Index.md",
+    "World/Settlements/Settlements Index.md"
+  ]
+}
